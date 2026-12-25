@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lange Adem pilates</title>
+<meta name="description" content="Demo van een website voor een pilatesstudio, met rooster, prijzen en boeken via WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Lange Adem pilates">
+<meta property="og:description" content="Demo website for a pilates studio">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238a4722'/%3E%3Cpath d='M11 7v18h11' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#22201d;--deep:#24221f;--oak:#e5dccf;--pop:#8a4722;--line:#22201d2e;--t:"Tenor Sans",Optima,Candara,sans-serif;--g:max(20px,calc(50vw - 600px))}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--t);font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:20px}h3{font-size:26px}p{margin:0;max-width:58ch}img{display:block;width:100%;object-fit:cover}
+button,input,select{font:inherit;color:inherit;border-radius:0}button{cursor:pointer}a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}[hidden]{display:none!important}
+.band{padding:clamp(76px,10vw,136px) var(--g)}.small{font-size:15px}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;background:var(--pop);color:#fff;font-weight:700;text-decoration:none;text-align:center}.cta:hover{background:#6d3618}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:26px;height:64px;padding:0 var(--g);background:#fff;transition:background .3s,color .3s}header.over{background:none;color:#fff}
+header>a:first-child{font:22px/1 var(--t);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:none;gap:26px}nav a{text-decoration:none;padding:12px 0;font-weight:600}nav a:hover{text-decoration:underline}
+.lang button{border:0;background:none;min-width:44px;height:44px;font-weight:700}.lang button[aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+header .cta{display:none;min-height:44px;padding:6px 20px}
+@media(min-width:960px){nav{display:flex}header .cta{display:inline-flex}}
+</style>
+<a id="strip" href="#prijzen" data-t="offer"></a>
+<header id="head"><a href="#hero" data-c="name"></a><nav><a href="#lessen" data-t="lessons"></a><a href="#rooster" data-t="timetable"></a><a href="#prijzen" data-t="prices"></a><a href="#bezoek" data-t="visit"></a></nav><div class="lang" role="group" aria-label="Taal / Language"><button id="lang-nl" data-lang="nl" aria-label="Nederlands">NL</button><button id="lang-en" data-lang="en" aria-label="English">EN</button></div><a class="cta" href="#rooster" data-t="try"></a></header>
+<main>
+<style>
+#strip{display:block;padding:10px 20px;background:var(--oak);text-align:center;font-weight:700;font-size:16px;line-height:1.4;text-underline-offset:4px}
+.hero{position:relative;margin-top:-64px;height:calc(100svh - 44px);min-height:560px;max-height:1000px;background:var(--deep);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.film>*{position:absolute;inset:0;opacity:0;animation:scene 28s linear infinite}.film>:nth-child(2){animation-delay:7s}.film>:nth-child(3){animation-delay:14s}.film>:nth-child(4){animation-delay:21s}
+.film>:first-child{animation-name:first}.film img{object-position:var(--p,50% 40%);filter:brightness(.8) sepia(.16) contrast(1.04)}.film.stop>*{animation-play-state:paused}
+@keyframes scene{0%{opacity:0;transform:scale(1.09)}5%{opacity:1}25%{opacity:1}30%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@keyframes first{0%{opacity:1;transform:scale(1.05)}25%{opacity:1}30%{opacity:0;transform:scale(1)}94%{opacity:0;transform:scale(1.09)}100%{opacity:1;transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.film>:first-child{opacity:1}}
+.hero::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:170px;background:linear-gradient(rgb(24 21 18/.72),transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 34%,rgb(24 21 18/.55) 62%,rgb(24 21 18/.93))}
+.hero>.film{position:absolute;inset:0}.hero>.txt{position:absolute;z-index:1;left:var(--g);right:var(--g);bottom:92px}
+.hero h1{font-size:clamp(54px,15.5vw,190px);white-space:nowrap;line-height:.92;letter-spacing:-.03em;margin-left:-.04em}.hero p{font-size:19px;line-height:1.45;margin-top:14px;max-width:34ch;font-weight:600}@media(max-width:959px){.hero p{padding-right:64px}}
+.hero .cta{display:none}.hero .play{bottom:92px}
+.play{position:absolute;right:12px;bottom:12px;z-index:2;width:48px;height:48px;border:0;background:var(--deep);display:grid;place-items:center}
+.play::before{content:"";width:13px;height:15px;border:solid #fff;border-width:0 4px}.play[aria-pressed=true]::before{border:0;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+@media(min-width:960px){.hero>.txt{bottom:52px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 40px;padding-right:80px}.hero h1{grid-column:1/-1;font-size:clamp(110px,13vw,190px)}.hero p{font-size:22px;margin-top:30px}.hero .cta{display:inline-flex;min-height:60px;padding-inline:36px;font-size:19px}.hero .play{bottom:58px;right:var(--g)}.hero::after{background:linear-gradient(transparent 28%,rgb(24 21 18/.5) 60%,rgb(24 21 18/.9))}}
+</style>
+<section class="hero" id="hero"><div class="film" id="film"><img src="https://images.pexels.com/photos/8769163/pexels-photo-8769163.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="" style="--p:78% 40%"><img src="https://images.pexels.com/photos/8769174/pexels-photo-8769174.jpeg?auto=compress&cs=tinysrgb&w=1900" alt="" style="--p:36% 50%"><img src="https://images.pexels.com/photos/8769161/pexels-photo-8769161.jpeg?auto=compress&cs=tinysrgb&w=1900" alt="" style="--p:50% 50%"><img src="https://images.pexels.com/photos/8769170/pexels-photo-8769170.jpeg?auto=compress&cs=tinysrgb&w=1900" alt="" style="--p:30% 50%"></div><button type="button" class="play" id="play" aria-pressed="false"></button><div class="txt"><h1 data-c="name"></h1><p data-t="line"></p><a class="cta" href="#rooster" data-t="try"></a></div></section>
+
+<style>
+#lessen .top{display:grid;gap:8px;margin-bottom:clamp(40px,6vw,80px)}#lessen .top h2{margin:0}
+#cards{display:grid;gap:clamp(56px,8vw,120px)}#lessen{padding-inline:0}#lessen .top{padding-inline:var(--g)}
+#cards article{display:grid;gap:26px}#cards img{height:auto;aspect-ratio:3/2}#cards article>div{padding-inline:var(--g)}
+#cards h3{font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.02em;margin-bottom:16px}#cards b{display:block;margin-top:14px}
+#cards button{border:0;background:none;padding:14px 0;font-weight:700;color:var(--pop);text-decoration:underline;text-underline-offset:5px}
+@media(min-width:860px){#lessen .top{grid-template-columns:1.15fr 1fr;gap:48px;align-items:end}#cards article{grid-template-columns:1.55fr 1fr;gap:0;align-items:center}#cards article>div{padding:0 var(--g) 0 clamp(40px,5vw,84px)}#cards article:nth-child(even){grid-template-columns:1fr 1.55fr}#cards article:nth-child(even) img{order:2}#cards article:nth-child(even)>div{padding:0 clamp(40px,5vw,84px) 0 var(--g)}}
+</style>
+<section class="band" id="lessen"><div class="top"><h2 data-t="lessonsT"></h2><p data-t="lessonsP"></p></div><div id="cards"></div></section>
+
+<style>
+#match{background:var(--oak);display:grid;gap:32px}#match h2{margin:0}#goals{display:grid;gap:10px}
+#goals button{border:1px solid var(--ink);background:none;min-height:62px;padding:12px 22px;text-align:left;font-size:18px;font-weight:600}#goals button[aria-pressed=true]{background:var(--ink);color:#fff}
+#fit h3{font-size:clamp(38px,4.4vw,60px);margin-bottom:12px}#fit p{margin-bottom:24px}
+@media(min-width:860px){#match{grid-template-columns:1.1fr 1fr 1.1fr;gap:56px;align-items:center}}
+</style>
+<section class="band" id="match"><h2 data-t="matchT"></h2><div id="goals"></div><div id="fit" aria-live="polite"></div></section>
+
+<style>
+#veren{background:var(--deep);color:#fff}#veren .top{display:grid;gap:8px;margin-bottom:clamp(40px,6vw,72px)}#veren .top h2{margin:0}
+#springs{margin:0}#springs div{display:grid;gap:4px 32px;padding:26px 0;border-top:1px solid #ffffff3d}
+#springs dt{font:32px/1.1 var(--t)}#springs dd{margin:0}#springs svg{display:block;width:100%;height:64px;margin:10px 0}
+@media(min-width:860px){#veren .top{grid-template-columns:1.15fr 1fr;gap:48px;align-items:end}#springs div{grid-template-columns:150px 1fr 250px;align-items:center}#springs dt{font-size:40px}#springs svg{height:84px;margin:0}}
+</style>
+<section class="band" id="veren"><div class="top"><h2 data-t="springT"></h2><p data-t="springP"></p></div><dl id="springs"></dl></section>
+
+<style>
+#rooster>p{margin-bottom:36px}
+#days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-bottom:2px solid var(--ink)}
+#days button{border:0;background:none;padding:10px 0;min-height:68px;line-height:1.25;font-size:15px}#days b{display:block;font:24px/1.2 var(--t)}
+#days button[aria-pressed=true]{background:var(--ink);color:#fff}#days button:disabled{opacity:.42;cursor:default}
+.plan{display:grid;gap:52px}#slots button{display:grid;grid-template-columns:70px 1fr auto;gap:2px 14px;align-items:baseline;width:100%;border:0;border-bottom:1px solid var(--line);background:none;padding:18px 10px;text-align:left}
+#slots b{font:23px/1.2 var(--t)}#slots i{font-style:normal;grid-column:2;font-size:15px}#slots time{font:23px/1.2 var(--t);font-variant-numeric:tabular-nums}
+#slots button:hover{background:#f3eee7}#slots button[aria-pressed=true]{background:var(--oak)}
+.out{padding-top:8px}.out label{display:block;font-weight:700;margin-bottom:4px}.out input{width:100%;height:52px;border:0;border-bottom:2px solid var(--ink);background:none;padding:0;font-size:18px;margin-bottom:26px}
+#msg{white-space:pre-line;background:#f3eee7;padding:24px;overflow-wrap:anywhere;margin:0 0 18px;max-width:none}.out .cta{width:100%}.out .small{margin-top:12px}
+@media(min-width:860px){.plan{grid-template-columns:1.25fr 1fr;gap:72px}.out{padding-top:20px}}
+</style>
+<section class="band" id="rooster"><h2 data-t="timetable"></h2><p data-t="timeP"></p><div id="days"></div><form class="plan" id="form"><div id="slots"></div><div class="out"><label for="who" data-t="who"></label><input id="who" autocomplete="given-name" maxlength="40"><p id="msg"></p><a class="cta" id="wa" target="_blank" rel="noopener" data-t="send" hidden></a><button class="cta" id="copy" type="submit" data-t="copy"></button><p class="small" id="status" role="status"></p></div></form></section>
+
+<style>
+#prijzen{background:var(--oak)}#list div{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding:20px 0;border-top:1px solid #22201d66}
+#list b{font:26px/1.2 var(--t)}#list i{font:32px/1 var(--t);text-align:right}#list span{grid-column:1/-1;font-size:16px}#prijzen>p{margin-top:28px}
+@media(min-width:760px){#list{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}#list div:first-child{grid-column:1/-1;padding-block:30px}#list div:first-child b{font-size:38px}#list div:first-child i{font-size:60px}}
+</style>
+<section class="band" id="prijzen"><h2 data-t="prices"></h2><div id="list"></div><p class="small" data-t="priceNote"></p></section>
+
+<style>
+#eerste{display:grid;gap:36px;padding-inline:0}#eerste>div{padding-inline:var(--g)}#eerste img{aspect-ratio:3/2}#eerste ul{list-style:none;padding:0;margin:20px 0 0}#eerste li{padding:18px 0;border-top:1px solid var(--line)}#eerste li b{display:block;font:24px/1.25 var(--t);font-weight:400;margin-bottom:4px}
+@media(min-width:860px){#eerste{grid-template-columns:1fr 1.3fr;gap:0;align-items:center}#eerste>div{padding-right:clamp(40px,5vw,84px)}#eerste img{height:100%;min-height:560px;aspect-ratio:auto}}
+</style>
+<section class="band" id="eerste"><div><h2 data-t="firstT"></h2><ul id="first"></ul></div><img src="https://images.pexels.com/photos/8769168/pexels-photo-8769168.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="" loading="lazy"></section>
+
+<style>
+#vragen{padding-top:0;display:grid;gap:24px}#faq details{border-top:1px solid var(--line)}#faq details:last-child{border-bottom:1px solid var(--line)}
+#faq summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:22px/1.3 var(--t);cursor:pointer;list-style:none}#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:"+";font-size:28px;line-height:1;color:var(--pop)}#faq details[open] summary::after{content:"\2013"}#faq p{padding:0 40px 24px 0}
+@media(min-width:860px){#vragen{grid-template-columns:1fr 1.6fr;gap:80px}}
+</style>
+<section class="band" id="vragen"><h2 data-t="faqT"></h2><div id="faq"></div></section>
+
+<style>
+#bezoek{background:var(--deep);color:#fff;display:grid;gap:56px}#bezoek address{font:27px/1.35 var(--t);white-space:pre-line}#bezoek a{display:inline-block;padding:12px 0;font-weight:700}#bezoek p{margin-top:12px}
+@media(min-width:760px){#bezoek{grid-template-columns:1fr 1fr;gap:80px}}
+footer{padding:44px var(--g) 120px;display:grid;gap:8px}footer b{font:28px/1 var(--t);font-weight:400}@media(min-width:960px){footer{padding-bottom:44px}#bar{display:none}}
+#bar{position:fixed;inset:auto 0 0;z-index:4;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff}#bar .cta{width:100%}
+</style>
+<section class="band" id="bezoek"><div><h2 data-t="visit"></h2><address data-c="address"></address><a id="route" target="_blank" rel="noopener" data-t="route"></a></div><div><h2 data-t="cancelT"></h2><p data-t="cancelP"></p></div></section>
+</main>
+<footer><b data-c="name"></b><a id="insta" target="_blank" rel="noopener">Instagram</a><p class="small" data-t="legal"></p><p class="small" id="demo" data-t="demo"></p></footer>
+<div id="bar"><a class="cta" href="#rooster" data-t="try"></a></div>
+
+<script>
+/* ===== INSTELLINGEN / SETTINGS: per studio alleen dit blok aanpassen ===== */
+const photo = n => `https://images.pexels.com/photos/${n}/pexels-photo-${n}.jpeg?auto=compress&cs=tinysrgb&w=1400`;
+const STUDIO = {
+  name: "Lange Adem", address: "Voorbeeldstraat 12\n1000 AA Amsterdam",
+  whatsapp: "",            // "06 12345678"; empty = message can only be copied
+  instagram: "", demo: true,
+  colors: { deep: "#24221f", oak: "#e5dccf", pop: "#8a4722" },
+  cancelHours: 12, group: 3,
+  closed: ["12-25","12-26","01-01"],   // month-day, no classes
+  // Sunday first: [time, lesson 0 reformer / 1 duo / 2 private, level 0 all / 1 beginners / 2 experienced]
+  week: [
+    [["10:00",0,0],["11:15",1,0]],
+    [["07:15",0,2],["09:00",0,1],["12:15",1,0],["18:00",0,0],["19:15",0,2]],
+    [["09:00",0,0],["10:15",2,0],["17:45",0,1],["19:00",1,0]],
+    [["07:15",0,0],["09:00",1,1],["12:15",0,0],["18:00",0,2],["19:15",0,1]],
+    [["09:00",0,1],["10:15",2,0],["17:45",0,0],["19:00",0,2]],
+    [["07:15",0,2],["09:00",0,0],["12:15",1,0],["16:30",2,0]],
+    [["09:00",0,0],["10:15",0,1],["11:30",1,0]]
+  ],
+  prices: [59, 15, 26, 220, 159, 55, 80]
+};
+const L = {
+nl: { lessons:"Lessen", timetable:"Rooster", prices:"Prijzen", visit:"Bezoek", try:"Boek een proefles",offer:`Nieuw bij ons? 3 lessen voor €${STUDIO.prices[0]}`, line:`Reformer pilates in Amsterdam, met hooguit ${STUDIO.group} mensen per les.`,
+  lessonsT:"Kleine lessen, veel aandacht", lessonsP:"Elke les duurt 50 minuten. De docent kijkt mee, corrigeert en past oefeningen aan als dat nodig is.",
+  cards:[["Reformer",`Trainen op een glijdende wagen met veren. Je werkt aan kracht, houding en controle.`,`Hooguit ${STUDIO.group} deelnemers`],["Duoles","Samen met een vriend, partner of collega. Jullie krijgen elk een eigen programma, met één docent.","Met z'n tweeën"],["Privéles","Een les die helemaal om jou draait. Prettig als je net begint of een specifiek doel hebt.","Eén op één"]],
+  see:"Bekijk de tijden", springT:"De veren bepalen hoe zwaar het is", springP:"De wagen van een reformer hangt aan vijf veren. Per oefening kiezen we welke je gebruikt. Minder veren is niet altijd lichter: je moet de wagen dan zelf stabiel houden.",
+  springs:[["Rood","Zwaar, voor beenwerk"],["Blauw","Middel, voor armen en romp"],["Geel","Licht, voor balans en controle"]],
+  timeP:"Kies een dag en een les. Je bericht staat daarna klaar om te versturen.", who:"Je voornaam", send:"Open in WhatsApp", copy:"Kopieer bericht", copied:"Gekopieerd. In de echte versie opent WhatsApp met dit bericht.", nocopy:"Kopiëren lukt hier niet. Selecteer de tekst hierboven.", hint:"Demo: er wordt niets verstuurd.", hintReal:"Je plek staat vast zodra je een bevestiging krijgt.",
+  level:["Alle niveaus","Voor beginners","Voor gevorderden"], none:"Geen lessen", min:"50 min",
+  list:[["Startpakket","3 reformerlessen in 3 weken, alleen voor nieuwe klanten"],["Proefles","Eén reformerles om kennis te maken"],["Losse les","Reformer in een kleine groep"],["10 lessen","6 maanden geldig"],["Maandabonnement","2 lessen per week, maandelijks opzegbaar"],["Duoles","Per persoon, 50 minuten"],["Privéles","Eén op één, 50 minuten"]], priceNote:"Prijzen zijn inclusief btw.",
+  firstT:"Je eerste les", first:[["Kom 10 minuten eerder","Dan stellen we de reformer in op jouw lengte."],["Neem antislipsokken mee","Draag kleding waarin je makkelijk beweegt."],["Vertel het ons vooraf","Ben je zwanger, geblesseerd of onder behandeling? Overleg eerst met je arts of fysiotherapeut en laat het de docent weten."]],
+  matchT:"Welke les past bij jou?", pick:"Bekijk de tijden", match:[["Ik doe dit voor het eerst",0,"In een kleine groep leer je rustig hoe de reformer werkt. Kies een les voor beginners."],["Ik wil sterker worden",0,"Met meer veren en langzame herhalingen train je je hele lichaam in 50 minuten."],["Ik heb een klacht of blessure",2,"De docent stemt elke oefening op jou af. Overleg vooraf met je arts of fysiotherapeut."],["Ik kom met iemand samen",1,"Samen op tijd, ieder op eigen niveau, met één docent die met jullie allebei meekijkt."]],
+  faqT:"Veelgestelde vragen", faq:[["Moet ik ervaring hebben?","Nee. Begin met een proefles of een les voor beginners. De docent legt het apparaat stap voor stap uit."],["Hoe vaak moet ik komen?","Eén keer per week is een goed begin. Wil je sneller vooruit, kom dan twee keer."],["Kan ik meedoen als ik zwanger ben?","Overleg eerst met je verloskundige of arts. Laat het ons weten vóór je boekt, dan kijken we samen welke les past."],["Wat trek ik aan?","Kleding die goed aansluit en waarin je makkelijk beweegt, met antislipsokken."],["Geven jullie ook les in het Engels?","Ja, alle lessen kunnen in het Nederlands en in het Engels."]],
+  route:"Route in Google Maps", cancelT:"Afzeggen", cancelP:`Afzeggen of verzetten kan gratis tot ${STUDIO.cancelHours} uur voor de les. Daarna telt de les als gevolgd.`, legal:"KvK-nummer en btw-id: vul in vóór publicatie", demo:"Dit is een demo. De studio, het adres, het rooster en de prijzen zijn verzonnen. Alle beelden zijn stockbeelden (Pexels, Gustavo Fring) en tonen geen docenten of klanten van deze studio. Hier komen foto's en video van de eigen studio.", pause:"Beelden pauzeren of afspelen",
+  msg:(n,l,d,t,w)=>`Hoi ${n}! Ik wil graag een les boeken.\n\n${l}\n${d} om ${t}\n\nIs er nog plek?${w?"\nGroetjes, "+w:""}` },
+en: { lessons:"Classes", timetable:"Timetable", prices:"Prices", visit:"Visit", try:"Book a trial class",offer:`New here? 3 classes for €${STUDIO.prices[0]}`, line:`Reformer pilates in Amsterdam, with no more than ${STUDIO.group} people per class.`,
+  lessonsT:"Small classes, close attention", lessonsP:"Every class lasts 50 minutes. The teacher watches, corrects and adapts exercises when needed.",
+  cards:[["Reformer","Training on a gliding carriage with springs. You work on strength, posture and control.",`${STUDIO.group} people at most`],["Duo","Together with a friend, partner or colleague. You each follow your own programme, with one teacher.","Two people"],["Private","A class built entirely around you. Useful if you are just starting or have a specific goal.","One to one"]],
+  see:"See the times", springT:"The springs decide how heavy it gets", springP:"A reformer's carriage is held by five springs. We choose which ones you use for each exercise. Fewer springs is not always easier: you then have to keep the carriage steady yourself.",
+  springs:[["Red","Heavy, for leg work"],["Blue","Medium, for arms and core"],["Yellow","Light, for balance and control"]],
+  timeP:"Pick a day and a class. Your message is then ready to send.", who:"Your first name", send:"Open in WhatsApp", copy:"Copy message", copied:"Copied. The real version opens WhatsApp with this message.", nocopy:"Copying isn't available here. Select the text above.", hint:"Demo: nothing is sent.", hintReal:"Your place is final once you get a confirmation.",
+  level:["All levels","For beginners","For experienced"], none:"No classes", min:"50 min",
+  list:[["Starter pack","3 reformer classes in 3 weeks, for new clients only"],["Trial class","One reformer class to get to know us"],["Single class","Reformer in a small group"],["10 classes","Valid for 6 months"],["Monthly membership","2 classes a week, cancel monthly"],["Duo class","Per person, 50 minutes"],["Private class","One to one, 50 minutes"]], priceNote:"Prices include VAT.",
+  firstT:"Your first class", first:[["Come 10 minutes early","We set the reformer to your height."],["Bring grip socks","Wear clothes you can move in easily."],["Tell us beforehand","Pregnant, injured or in treatment? Check with your doctor or physiotherapist first and let the teacher know."]],
+  matchT:"Which class suits you?", pick:"See the times", match:[["It's my first time",0,"In a small group you learn at an easy pace how the reformer works. Pick a class for beginners."],["I want to get stronger",0,"With more springs and slow repetitions you train your whole body in 50 minutes."],["I have a complaint or injury",2,"The teacher adapts every exercise to you. Check with your doctor or physiotherapist first."],["I'm coming with someone",1,"Same hour, each at your own level, with one teacher watching you both."]],
+  faqT:"Common questions", faq:[["Do I need experience?","No. Start with a trial class or a beginners' class. The teacher explains the machine step by step."],["How often should I come?","Once a week is a good start. Come twice if you want to progress faster."],["Can I join if I'm pregnant?","Check with your midwife or doctor first. Let us know before you book, and we'll see together which class fits."],["What do I wear?","Close-fitting clothes you can move in easily, with grip socks."],["Do you teach in English?","Yes, every class can be in Dutch or English."]],
+  route:"Directions in Google Maps", cancelT:"Cancelling", cancelP:`Cancel or move your class for free up to ${STUDIO.cancelHours} hours before it starts. After that it counts as taken.`, legal:"Chamber of Commerce number and VAT ID: add before publishing", demo:"This is a demo. The studio, address, timetable and prices are made up. All images are stock (Pexels, Gustavo Fring) and don't show this studio's teachers or clients. The studio's own photos and video go here.", pause:"Pause or play images",
+  msg:(n,l,d,t,w)=>`Hi ${n}! I'd like to book a class.\n\n${l}\n${d} at ${t}\n\nIs there still a place?${w?"\nThanks, "+w:""}` }
+};
+{
+const $=i=>document.getElementById(i),all=(q,f)=>document.querySelectorAll(q).forEach(f);
+let S={lang:"nl",day:0,slot:0,who:"",goal:0},t;
+try{if(localStorage.getItem("la-lang")=="en")S.lang="en"}catch{}
+const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i+1);return d});
+const loc=()=>S.lang=="nl"?"nl-NL":"en-GB",md=d=>String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"),on=d=>STUDIO.closed.includes(md(d))?[]:STUDIO.week[d.getDay()],slots=()=>on(days[S.day]);S.day=Math.max(0,days.findIndex(d=>on(d).length));
+const tel=()=>{const n=STUDIO.whatsapp.replace(/\D/g,"").replace(/^00/,"");return n[0]=="0"?"31"+n.slice(1):n};
+const coil=(c,w,n)=>{const L=900,a=70,step=(L-a-20)/n;return`<svg viewBox="0 0 900 84" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><rect x="0" y="20" width="${a}" height="44" rx="6" fill="${c}"/><path d="M${a} 42${Array.from({length:n*2},(_,i)=>`q${step/4} ${i%2?64:-64} ${step/2} 0`).join("")}h20" fill="none" stroke="#e8ecec" stroke-width="${w}" stroke-linecap="round"/></svg>`};
+function msg(){const s=slots()[S.slot];$("msg").textContent=t.msg(STUDIO.name,`${t.cards[s[1]][0]}, ${t.level[s[2]].toLowerCase()}`,days[S.day].toLocaleDateString(loc(),{weekday:"long",day:"numeric",month:"long"}),s[0],S.who.trim());
+  const n=tel();$("wa").hidden=!n;$("copy").hidden=!!n;if(n)$("wa").href=`https://wa.me/${n}?text=${encodeURIComponent($("msg").textContent)}`;$("status").textContent=n?t.hintReal:t.hint}
+function plan(){if(!slots()[S.slot])S.slot=0;
+  $("days").innerHTML=days.map((d,i)=>`<button type="button" id="day-${i}" data-day="${i}" aria-pressed="${i==S.day}"${on(d).length?"":` disabled title="${t.none}"`}>${d.toLocaleDateString(loc(),{weekday:"short"})}<b>${d.getDate()}</b></button>`).join("");
+  $("slots").innerHTML=slots().map((s,i)=>`<button type="button" id="slot-${i}" data-slot="${i}" aria-pressed="${i==S.slot}"><time>${s[0]}</time><b>${t.cards[s[1]][0]}</b><span>${t.min}</span><i>${t.level[s[2]]}</i></button>`).join("");msg()}
+function fit(){$("goals").innerHTML=t.match.map((m,i)=>`<button type="button" id="goal-${i}" data-goal="${i}" aria-pressed="${i==S.goal}">${m[0]}</button>`).join("");const m=t.match[S.goal];$("fit").innerHTML=`<h3>${t.cards[m[1]][0]}</h3><p>${m[2]}</p><button type="button" class="cta" data-find="${m[1]}">${t.pick}</button>`}
+function render(){t=L[S.lang];document.documentElement.lang=S.lang;
+  all("[data-t]",e=>e.textContent=t[e.dataset.t]);all("[data-c]",e=>e.textContent=STUDIO[e.dataset.c]);all("[data-lang]",e=>e.setAttribute("aria-pressed",e.dataset.lang==S.lang));
+  $("cards").innerHTML=t.cards.map((c,i)=>`<article><img src="${photo([8769173,8769176,8769171][i])}" alt="" loading="lazy" width="1340" height="893"><div><h3>${c[0]}</h3><p>${c[1]}</p><b>${c[2]}</b><button type="button" data-find="${i}">${t.see}</button></div></article>`).join("");
+  $("springs").innerHTML=t.springs.map((s,i)=>`<div><dt>${s[0]}</dt>${coil(["#d23a30","#4a7fd0","#ecb52b"][i],[9,6,3.5][i],[34,26,18][i])}<dd>${s[1]}</dd></div>`).join("");
+  $("list").innerHTML=t.list.map((p,i)=>`<div><b>${p[0]}</b><i>€${STUDIO.prices[i]}</i><span>${p[1]}</span></div>`).join("");
+  $("first").innerHTML=t.first.map(f=>`<li><b>${f[0]}</b>${f[1]}</li>`).join("");fit();$("faq").innerHTML=t.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");$("play").setAttribute("aria-label",t.pause);plan()}
+for(const k in STUDIO.colors)document.documentElement.style.setProperty("--"+k,STUDIO.colors[k]);
+$("route").href="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(STUDIO.address.replace(/\n/g,", "));$("insta").href="https://www.instagram.com/"+STUDIO.instagram;$("demo").hidden=!STUDIO.demo;
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.goal){S.goal=+d.goal;fit()}
+  else if(d.lang){S.lang=d.lang;try{localStorage.setItem("la-lang",d.lang)}catch{}render()}
+  else if(d.day){S.day=+d.day;S.slot=0;plan()}else if(d.slot){S.slot=+d.slot;plan()}
+  else if(d.find){const i=days.findIndex(x=>on(x).some(s=>s[1]==d.find));S.day=i;S.slot=slots().findIndex(s=>s[1]==d.find);plan();$("rooster").scrollIntoView()}
+  if(b.id)$(b.id)?.focus({preventScroll:true})});
+$("who").oninput=e=>{S.who=e.target.value;msg()};
+$("form").onsubmit=async e=>{e.preventDefault();if(tel())return;try{await navigator.clipboard.writeText($("msg").textContent);$("status").textContent=t.copied}catch{$("status").textContent=t.nocopy}};
+$("play").onclick=()=>{const p=$("film").classList.toggle("stop");$("play").setAttribute("aria-pressed",p)};
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)$("play").hidden=true;
+new IntersectionObserver(([e])=>$("head").classList.toggle("over",e.isIntersecting),{rootMargin:"-70px 0px 0px"}).observe($("hero"));
+render();
+}
+</script>
+</body>
+</html>
